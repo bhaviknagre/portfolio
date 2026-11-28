@@ -502,6 +502,26 @@ ul { list-style: none; }
   color: var(--accent);
 }
 
+.skill-proof {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.skill-proof span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.skill-proof a, .earlier-work a { color: var(--text-primary); text-decoration: underline; text-decoration-color: var(--accent-glow); text-underline-offset: 3px; }
+.skill-proof a:hover, .earlier-work a:hover { color: var(--accent); }
+
 /* ================= EXPERIENCE TIMELINE ================= */
 .timeline {
   position: relative;
@@ -821,6 +841,29 @@ ul { list-style: none; }
 .project-body p { color: var(--text-secondary); font-size: 0.92rem; flex: 1; }
 
 .tag-list-sm .tag { font-size: 0.72rem; padding: 4px 9px; }
+
+.project-facts {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  margin: 0;
+  border-left: 2px solid var(--accent-glow);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+.project-facts strong { color: var(--text-primary); font-weight: 600; }
+
+.earlier-work {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
 
 .project-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 
